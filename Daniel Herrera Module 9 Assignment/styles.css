@@ -1,0 +1,86 @@
+/Custom Stylesheet for Daniel Herrera's Portfolio/
+
+/Repetition & Contrast Enhancements /
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #212529;
+}
+
+header h1 {
+    letter-spacing: -0.5px;
+}
+
+.table th {
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+/Proximity & Alignment adjustments/
+section {
+    transition: transform 0.2s ease-in-out;
+}
+
+.ratio iframe {
+    border: none;
+}
+
+/Interactive Toggle Button & Content Styles/
+.toggle-btn {
+    background-color: #0d6efd;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    /Custom Modification: Smooth transition speed and scale hover effect/
+    transition: background-color 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+/CSS Hover Effect/
+.toggle-btn:hover {
+    background-color: #0b5ed7;
+    transform: scale(1.05);
+}
+
+/CSS Styling Based on State (when content is visible)/
+.toggle-btn.active-state {
+    background-color: #198754; /Changes to green when expanded/
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.toggle-btn.active-state:hover {
+    background-color: #157347;
+}
+
+/Hidden Content Box/
+.extra-info-box {
+    display: none;
+    margin-top: 15px;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-left: 4px solid #198754;
+    border-radius: 4px;
+}
+
+.extra-info-box.show-content {
+    display: block;
+}
+
+/Module 9: Newsletter & SVG Styles/
+.newsletter-section {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-left: 5px solid #0d6efd;
+}
+
+.newsletter-input {
+    max-width: 400px;
+}
+
+.svg-icon {
+    width: 24px;
+    height: 24px;
+    fill: currentColor;
+    vertical-align: middle;
+}
